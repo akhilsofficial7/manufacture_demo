@@ -1,0 +1,156 @@
+body {
+  background-color: #ffffff;
+  color: #171a20;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.navbar-brand {
+  letter-spacing: 0.18em;
+  font-size: 0.95rem;
+}
+
+.tesla-dropdown {
+  position: static;
+}
+
+.tesla-mega-menu {
+  width: 100%;
+  left: 0;
+  right: 0;
+  top: 100%;
+  border: 0;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 0;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+  padding: 2.25rem 0;
+  background: #ffffff;
+}
+
+.mega-thumb {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #f4f4f4;
+}
+
+.mega-links a {
+  display: block;
+  padding: 0.28rem 0;
+  color: #393c41;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.mega-links a:hover {
+  color: #171a20;
+  text-decoration: underline;
+}
+
+.hero-carousel .carousel-item {
+  height: 76vh;
+  min-height: 460px;
+  max-height: 760px;
+  background-color: #111418;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-carousel .carousel-item > img,
+.hero-carousel .carousel-item > video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.62);
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 2rem 3.5rem;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-overlay a,
+.hero-overlay button {
+  pointer-events: auto;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  z-index: 6;
+  width: 64px;
+  opacity: 1;
+}
+
+.tesla-arrow-box {
+  width: 38px;
+  height: 38px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #171a20;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pause-play-btn {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  z-index: 7;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 4px;
+  background: rgba(23, 26, 32, 0.72);
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.pause-play-btn:hover {
+  background: rgba(23, 26, 32, 0.95);
+}
+
+.hero-carousel .carousel-indicators {
+  z-index: 6;
+}
+
+.hero-carousel .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.wa-icon {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  max-width: 24px !important;
+  object-fit: contain !important;
+  filter: none !important;
+  display: inline-block;
+}
+
+.wa-icon-sm {
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px !important;
+  max-width: 18px !important;
+  object-fit: contain !important;
+  filter: none !important;
+  display: inline-block;
+}
