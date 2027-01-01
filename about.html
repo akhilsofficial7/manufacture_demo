@@ -3,21 +3,66 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About — AJA PACKING CONTAINERS</title>
+  <title>About — AJA Containers Private Limited</title>
+  <link rel="icon" type="image/png" href="logo.png" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="style.css" rel="stylesheet" />
+  <style>
+    .brand-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo-img {
+      height: 36px;
+      width: 36px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 2px;
+    }
+    .wa-float-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 84px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #16a34a;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .wa-float-btn:hover {
+      background: #15803d;
+      color: #ffffff;
+    }
+  </style>
 </head>
 <body class="d-flex flex-column min-vh-100">
   <nav class="navbar navbar-expand-lg border-bottom sticky-top">
     <div class="container position-relative">
-      <a class="navbar-brand fw-bold text-uppercase" href="index.html"></a>
+      <a class="navbar-brand fw-bold text-uppercase brand-logo-wrap" href="index.html">
+        <img
+          src="logo.webp"
+          alt="AJA Containers Logo"
+          class="brand-logo-img"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'AJA',className:'badge text-bg-warning text-dark'}))">
+        <span>AJA Containers Private Limited</span>
+      </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav mx-auto gap-lg-3">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a> AJA PACKING CONTAINERS</li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
 
           <li class="nav-item dropdown tesla-dropdown">
             <a class="nav-link dropdown-toggle" href="products.html" id="productsMenu" aria-expanded="false">
@@ -30,21 +75,21 @@
                     <div class="row g-4 text-center">
                       <div class="col-md-4">
                         <a href="products.html#heavy" class="text-decoration-none text-dark d-block">
-                          <img src="manufacturer.png" class="mega-thumb mb-2" alt="Cargo Cartons" onerror="this.src='https://placehold.co/600x320/2a1d0f/f6e8d2?text=Cargo+Cartons'">
-                          <div class="fw-semibold small">Cargo Cartons</div>
+                          <img src="battery.webp" class="mega-thumb mb-2" alt="Corrugated Cartons" onerror="this.src='https://placehold.co/600x320/0c1624/f8fafc?text=Corrugated+Cartons'">
+                          <div class="fw-semibold small">Corrugated Cartons</div>
                           <div class="small text-muted"><span class="text-decoration-underline">View Specs</span></div>
                         </a>
                       </div>
                       <div class="col-md-4">
                         <a href="products.html#stretch-film" class="text-decoration-none text-dark d-block">
-                          <img src="plastic image.png" class="mega-thumb mb-2" alt="Plastic Stretch Film" onerror="this.src='https://placehold.co/600x320/2a1d0f/f6e8d2?text=Plastic+Film'">
+                          <img src="film.png" class="mega-thumb mb-2" alt="Plastic Stretch Film" onerror="this.src='https://placehold.co/600x320/0c1624/f8fafc?text=Plastic+Film'">
                           <div class="fw-semibold small">Plastic Stretch Film</div>
                           <div class="small text-muted"><span class="text-decoration-underline">View Specs</span></div>
                         </a>
                       </div>
                       <div class="col-md-4">
                         <a href="products.html#ecommerce" class="text-decoration-none text-dark d-block">
-                          <img src="die.png" class="mega-thumb mb-2" alt="Die-Cut & Export" onerror="this.src='https://placehold.co/600x320/2a1d0f/f6e8d2?text=Die-Cut+%26+Export'">
+                          <img src="dieexp.webp" class="mega-thumb mb-2" alt="Die-Cut & Export" onerror="this.src='https://placehold.co/600x320/0c1624/f8fafc?text=Die-Cut+%26+Export'">
                           <div class="fw-semibold small">Die-Cut &amp; Export</div>
                           <div class="small text-muted"><span class="text-decoration-underline">View Specs</span></div>
                         </a>
@@ -66,47 +111,69 @@
             </div>
           </li>
 
+          <li class="nav-item"><a class="nav-link" href="machinery.html">Machinery</a></li>
           <li class="nav-item"><a class="nav-link active fw-semibold" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
         </ul>
-
-        <div class="d-flex gap-2">
-          <a href="https://wa.me/917559073272" target="_blank" aria-label="WhatsApp" title="WhatsApp" class="text-decoration-none d-inline-flex align-items-center">
-            <img src="whatsapp.png" alt="WhatsApp" class="wa-icon" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'💬',style:'font-size:22px;line-height:1;'}))">
-          </a>
-        </div>
       </div>
     </div>
   </nav>
 
   <!-- Header -->
-  <header class="py-5 border-bottom" style="background: radial-gradient(ellipse at 50% 0%, #26190c, #120c06 75%);">
+  <header class="py-5 border-bottom" style="background: radial-gradient(circle at 50% 0%, #122136 0%, #060d16 78%);">
     <div class="container">
-      <p class="text-uppercase small mb-2" style="letter-spacing: 0.16em; color: var(--accent-gold);">Upcoming Facility</p>
-      <h1 class="display-6 fw-semibold mb-2">About Manufacture</h1>
-      <p class="text-muted mb-0 col-lg-8">
-        Dedicated B2B packaging unit in development for heavy-duty corrugated cargo cartons and allied industrial stretch films.
+      <p class="text-uppercase small mb-2" style="letter-spacing: 0.16em; color: var(--accent-amber-hover);">Who We Are</p>
+      <h1 class="display-6 fw-semibold mb-2 text-white">About AJA Containers Private Limited</h1>
+      <p class="mb-0 col-lg-8" style="color: var(--text-muted-navy);">
+        We are a dedicated B2B packaging manufacturer specializing in high-strength corrugated carton boxes and industrial stretch wrapping films, built for businesses that demand durability, precision, and dependable supply.
       </p>
     </div>
   </header>
 
   <main class="py-5">
     <div class="container">
-      <!-- Operations -->
+      <!-- Company Overview -->
+      <div class="row g-4 mb-5">
+        <div class="col-lg-8">
+          <p class="text-uppercase small mb-1" style="letter-spacing: 0.16em; color: var(--accent-amber);">Company Overview</p>
+          <h2 class="h4 fw-semibold mb-3">Engineered for Strength. Built for Reliability.</h2>
+          <p class="text-muted">
+            Located at Plastic Park, Tamot, Raisen, Madhya Pradesh, <strong>AJA Containers Private Limited</strong> delivers custom corrugated packaging solutions across industrial, battery, pharmaceutical, FMCG, e-commerce, and export sectors.
+          </p>
+          <p class="text-muted mb-0">
+            From 3-Ply, 5-Ply, and 7-Ply heavy-duty shipping cartons to precision die-cut boxes and high-cling stretch films, every product is manufactured with consistent GSM, flute integrity, and stacking strength to protect your goods throughout storage and transit.
+          </p>
+        </div>
+        <div class="col-lg-4">
+          <div class="p-4 border rounded h-100 d-flex flex-column justify-content-center">
+            <h3 class="h6 fw-bold text-uppercase mb-3">What Sets Us Apart</h3>
+            <ul class="small text-muted mb-0 ps-3 d-flex flex-column gap-2">
+              <li><strong>Custom Specs:</strong> Tailored dimensions, ply, and GSM options</li>
+              <li><strong>Consistent Quality:</strong> Strong fluting, crisp creasing &amp; secure seams</li>
+              <li><strong>B2B Reliability:</strong> Ready for bulk orders &amp; on-time dispatch</li>
+              <li><strong>Complete Packaging:</strong> Corrugated cartons &amp; allied stretch films</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divisions -->
       <div class="row g-4 mb-5">
         <div class="col-md-6">
           <div class="p-4 border rounded h-100">
-            <h2 class="h5 fw-bold">Core Operations</h2>
+            <span class="badge text-bg-dark mb-2">Primary Division</span>
+            <h2 class="h5 fw-bold">Corrugated Carton Manufacturing</h2>
             <p class="text-muted small mb-0">
-              3-Ply, 5-Ply, and 7-Ply corrugated shipping boxes, die-cut mailers, partitions, and export-grade cartons tailored for stacking strength.
+              3-Ply, 5-Ply, and 7-Ply corrugated shipping boxes, heavy industrial battery cartons, pharma outer shippers, FMCG master cartons, die-cut mailers, and export-grade boxes tailored for maximum stacking strength.
             </p>
           </div>
         </div>
         <div class="col-md-6">
           <div class="p-4 border rounded h-100">
-            <h2 class="h5 fw-bold">Allied Film Division</h2>
+            <span class="badge text-bg-secondary mb-2">Allied Division</span>
+            <h2 class="h5 fw-bold">Industrial Stretch &amp; Wrap Film</h2>
             <p class="text-muted small mb-0">
-              High-cling industrial stretch and luggage wrap film rolls to keep pallets, cargo bundles, and transit goods locked in place.
+              High-cling LLDPE industrial stretch and luggage wrap film rolls engineered to lock pallets, bundle cargo tightly, and safeguard transit goods against dust and shifting.
             </p>
           </div>
         </div>
@@ -114,7 +181,7 @@
 
       <!-- Directors Section -->
       <div class="mb-5">
-        <p class="text-uppercase small mb-1" style="letter-spacing: 0.16em; color: var(--accent-gold);">Leadership</p>
+        <p class="text-uppercase small mb-1" style="letter-spacing: 0.16em; color: var(--accent-amber);">Leadership</p>
         <h2 class="h4 fw-semibold mb-4">Directors</h2>
         <div class="row g-4">
           <div class="col-md-6">
@@ -123,14 +190,14 @@
                 src="arung.jpg"
                 alt="Dr. Arun G Krishna"
                 class="w-100"
-                style="height: 300px; object-fit: cover; object-position: center 15%; border-bottom: 1px solid var(--border-kraft); background: #1d130a;"
-                onerror="this.src='https://placehold.co/600x400/1d130a/e0b26c?text=Dr.+Arun+G+Krishna'"
+                style="height: 320px; object-fit: cover; object-position: center 15%; border-bottom: 1px solid var(--border-subtle); background: #0c1624;"
+                onerror="this.src='https://placehold.co/600x400/0c1624/f8fafc?text=Dr.+Arun+G+Krishna'"
               />
               <div class="p-4">
-                <h3 class="h5 fw-bold mb-1" style="color: var(--accent-glow);">Dr. Arun G Krishna</h3>
+                <h3 class="h5 fw-bold mb-1">Dr. Arun G Krishna</h3>
                 <p class="small text-muted mb-2">Director &amp; Co-Owner</p>
                 <p class="small mb-0 text-muted">
-                  Leading strategic planning, operations, and B2B client partnerships for Manufacture.
+                  Leading strategic planning, operations, and B2B client partnerships for AJA Containers Private Limited.
                 </p>
               </div>
             </div>
@@ -142,14 +209,14 @@
                 src="fransis.jpg"
                 alt="Dr. Alan Francis"
                 class="w-100"
-                style="height: 300px; object-fit: cover; object-position: center 15%; border-bottom: 1px solid var(--border-kraft); background: #1d130a;"
-                onerror="this.src='https://placehold.co/600x400/1d130a/e0b26c?text=Dr.+Alan+Francis'"
+                style="height: 320px; object-fit: cover; object-position: center 15%; border-bottom: 1px solid var(--border-subtle); background: #0c1624;"
+                onerror="this.src='https://placehold.co/600x400/0c1624/f8fafc?text=Dr.+Alan+Francis'"
               />
               <div class="p-4">
-                <h3 class="h5 fw-bold mb-1" style="color: var(--accent-glow);">Dr. Alan Francis</h3>
+                <h3 class="h5 fw-bold mb-1">Dr. Alan Francis</h3>
                 <p class="small text-muted mb-2">Director &amp; Co-Owner</p>
                 <p class="small mb-0 text-muted">
-                  Overseeing production standards, facility development, and quality assurance.
+                  Overseeing production standards, manufacturing operations, and quality assurance.
                 </p>
               </div>
             </div>
@@ -161,9 +228,10 @@
       <div class="row g-4">
         <div class="col-12">
           <div class="p-4 border rounded">
-            <h2 class="h5 fw-bold mb-2">Site &amp; Direct Desk</h2>
-            <p class="small mb-1"><strong>Plot:</strong> Plot No. 70 S5, Plastic Park, Tamot, Raisen, Madhya Pradesh, India</p>
-            <p class="small mb-3"><strong>Email:</strong> <a href="mailto:sales@manufacture-demo.com" class="text-dark">sales@manufacture-demo.com</a></p>
+            <h2 class="h5 fw-bold mb-2">Facility &amp; Direct Desk</h2>
+            <p class="small mb-1"><strong>Company:</strong> AJA Containers Private Limited</p>
+            <p class="small mb-1"><strong>Address:</strong> Plot No. 70 S5, Plastic Park, Tamot, Raisen, Madhya Pradesh, India</p>
+            <p class="small mb-3"><strong>Email:</strong> <a href="mailto:ajapackingcontainers@gmail.com" class="text-dark">ajapackingcontainers@gmail.com</a></p>
             <div class="d-flex flex-wrap gap-2">
               <a href="https://wa.me/917559073272" target="_blank" class="btn btn-sm btn-success d-inline-flex align-items-center gap-1">
                 <img src="whatsapp.png" alt="WhatsApp" class="wa-icon-sm" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'💬',style:'font-size:15px;line-height:1;'}))">
@@ -180,8 +248,21 @@
     </div>
   </main>
 
-  <footer class="py-3 border-top text-center small mt-auto">
-    &copy; 2026 Manufacture. All rights reserved.
+  <!-- Floating / Popup WhatsApp Button -->
+  <a
+    href="https://wa.me/917012779790?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20AJA%20Containers."
+    target="_blank"
+    rel="noopener"
+    class="wa-float-btn"
+    aria-label="WhatsApp +91 70127 79790"
+    title="WhatsApp: +91 70127 79790"
+  >
+    <img src="whatsapp.png" alt="WhatsApp" class="wa-icon-sm" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'💬',style:'font-size:18px;line-height:1;'}))">
+    <span>WhatsApp</span>
+  </a>
+
+  <footer class="py-4 border-top text-center small mt-auto">
+    &copy; 2027 AJA Containers Private Limited. All rights reserved.
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -203,5 +284,6 @@
       });
     });
   </script>
+  <script src="chatbot.js"></script>
 </body>
 </html>

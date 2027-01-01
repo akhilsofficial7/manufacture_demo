@@ -1,46 +1,49 @@
 :root {
-  --bg-studio: #120c06;
-  --bg-elevated: #1d130a;
-  --bg-card: #2a1d0f;
-  --text-kraft: #f6e8d2;
-  --text-muted-kraft: #c8b293;
-  --accent-gold: #e0b26c;
-  --accent-glow: #ffd48a;
-  --border-kraft: rgba(224, 178, 108, 0.22);
-  color-scheme: dark;
+  --bg-page: #f4f6f8;
+  --bg-surface: #ffffff;
+  --bg-navy: #060d16;
+  --bg-navy-elevated: #0c1624;
+  --text-dark: #0f172a;
+  --text-muted-light: #475569;
+  --text-light: #f8fafc;
+  --text-muted-navy: #cbd5e1;
+  --accent-amber: #b87c32;
+  --accent-amber-hover: #d1913f;
+  --border-subtle: rgba(15, 23, 42, 0.12);
+  --border-navy: rgba(255, 255, 255, 0.14);
 }
 
 body {
-  background-color: var(--bg-studio);
-  color: var(--text-kraft);
+  background-color: var(--bg-page);
+  color: var(--text-dark);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 /* Navbar & Tesla Mega Menu */
 .navbar {
-  background-color: rgba(18, 12, 6, 0.94) !important;
-  border-bottom-color: var(--border-kraft) !important;
+  background-color: var(--bg-navy) !important;
+  border-bottom-color: var(--border-navy) !important;
   backdrop-filter: blur(10px);
 }
 
 .navbar-brand {
-  letter-spacing: 0.18em;
-  font-size: 0.95rem;
-  color: var(--accent-glow) !important;
+  letter-spacing: 0.14em;
+  font-size: 0.92rem;
+  color: var(--text-light) !important;
 }
 
 .navbar .nav-link {
-  color: var(--text-kraft) !important;
+  color: var(--text-light) !important;
 }
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-  color: var(--accent-gold) !important;
+  color: var(--accent-amber-hover) !important;
 }
 
 .navbar-toggler {
-  border-color: var(--border-kraft);
-  filter: invert(0.88);
+  border-color: var(--border-navy);
+  filter: invert(1);
 }
 
 .tesla-dropdown {
@@ -53,23 +56,23 @@ body {
   right: 0;
   top: 100%;
   border: 0;
-  border-bottom: 1px solid var(--border-kraft);
+  border-bottom: 1px solid var(--border-navy);
   border-radius: 0;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 18px 40px rgba(6, 13, 22, 0.45);
   padding: 2.25rem 0;
-  background: var(--bg-elevated);
+  background: var(--bg-navy-elevated);
 }
 
 .tesla-mega-menu .text-dark {
-  color: var(--text-kraft) !important;
+  color: var(--text-light) !important;
 }
 
 .tesla-mega-menu .text-muted {
-  color: var(--text-muted-kraft) !important;
+  color: var(--text-muted-navy) !important;
 }
 
 .tesla-mega-menu .border-lg-start {
-  border-color: var(--border-kraft) !important;
+  border-color: var(--border-navy) !important;
 }
 
 .mega-thumb {
@@ -77,20 +80,20 @@ body {
   height: 110px;
   object-fit: cover;
   border-radius: 6px;
-  background: var(--bg-card);
-  border: 1px solid var(--border-kraft);
+  background: var(--bg-navy);
+  border: 1px solid var(--border-navy);
 }
 
 .mega-links a {
   display: block;
   padding: 0.28rem 0;
-  color: var(--text-muted-kraft);
+  color: var(--text-muted-navy);
   text-decoration: none;
   font-size: 0.9rem;
 }
 
 .mega-links a:hover {
-  color: var(--accent-glow);
+  color: var(--accent-amber-hover);
   text-decoration: underline;
 }
 
@@ -99,7 +102,7 @@ body {
   height: 76vh;
   min-height: 460px;
   max-height: 760px;
-  background-color: var(--bg-studio);
+  background-color: var(--bg-navy);
   position: relative;
   overflow: hidden;
 }
@@ -109,7 +112,7 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.56) sepia(0.18);
+  filter: brightness(0.55);
   display: block;
 }
 
@@ -121,11 +124,11 @@ body {
   justify-content: center;
   align-items: center;
   text-align: center;
-  color: var(--text-kraft);
+  color: var(--text-light);
   padding: 2rem 3.5rem;
   z-index: 2;
   pointer-events: none;
-  background: radial-gradient(ellipse at center, rgba(18, 12, 6, 0.35), rgba(18, 12, 6, 0.72));
+  background: radial-gradient(ellipse at center, rgba(6, 13, 22, 0.35), rgba(6, 13, 22, 0.75));
 }
 
 .hero-overlay a,
@@ -134,16 +137,16 @@ body {
 }
 
 .hero-overlay .btn-primary {
-  background-color: var(--accent-gold);
-  border-color: var(--accent-gold);
-  color: #1c1208;
+  background-color: var(--accent-amber);
+  border-color: var(--accent-amber);
+  color: #ffffff;
   font-weight: 600;
 }
 
 .hero-overlay .btn-primary:hover {
-  background-color: var(--accent-glow);
-  border-color: var(--accent-glow);
-  color: #1c1208;
+  background-color: var(--accent-amber-hover);
+  border-color: var(--accent-amber-hover);
+  color: #ffffff;
 }
 
 .carousel-control-prev,
@@ -156,16 +159,15 @@ body {
 .tesla-arrow-box {
   width: 38px;
   height: 38px;
-  background: rgba(42, 29, 15, 0.9);
-  color: var(--accent-glow);
-  border: 1px solid var(--border-kraft);
+  background: rgba(6, 13, 22, 0.88);
+  color: var(--text-light);
+  border: 1px solid var(--border-navy);
   border-radius: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1.35rem;
   font-weight: 600;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
 }
 
 .pause-play-btn {
@@ -175,16 +177,16 @@ body {
   z-index: 7;
   width: 38px;
   height: 38px;
-  border: 1px solid var(--border-kraft);
+  border: 1px solid var(--border-navy);
   border-radius: 4px;
-  background: rgba(29, 19, 10, 0.85);
-  color: var(--accent-glow);
+  background: rgba(6, 13, 22, 0.88);
+  color: var(--text-light);
   font-size: 0.95rem;
   cursor: pointer;
 }
 
 .pause-play-btn:hover {
-  background: var(--bg-card);
+  background: var(--accent-amber);
 }
 
 .hero-carousel .carousel-indicators {
@@ -196,7 +198,7 @@ body {
   height: 10px;
   border-radius: 50%;
   margin: 0 5px;
-  background-color: var(--accent-gold);
+  background-color: var(--accent-amber-hover);
 }
 
 /* WhatsApp icons */
@@ -220,48 +222,48 @@ body {
   display: inline-block;
 }
 
-/* Sections & Cards matching the 3D studio palette */
-section.border-bottom,
-section.bg-light {
-  background-color: var(--bg-studio) !important;
-  border-bottom-color: var(--border-kraft) !important;
+/* Sections & Cards matching screenshot */
+section.border-bottom {
+  background-color: var(--bg-surface) !important;
+  border-bottom-color: var(--border-subtle) !important;
 }
 
 section.bg-light {
-  background: radial-gradient(ellipse at 50% 0%, #26190c, var(--bg-studio) 75%) !important;
+  background-color: var(--bg-page) !important;
 }
 
 .border,
 .border.rounded {
-  border-color: var(--border-kraft) !important;
-  background-color: var(--bg-card);
+  border-color: var(--border-subtle) !important;
+  background-color: var(--bg-surface);
+  color: var(--text-dark);
 }
 
 .text-muted {
-  color: var(--text-muted-kraft) !important;
+  color: var(--text-muted-light) !important;
 }
 
 .badge.text-bg-dark {
-  background-color: var(--accent-gold) !important;
-  color: #1c1208 !important;
+  background-color: var(--bg-navy) !important;
+  color: var(--text-light) !important;
 }
 
 .badge.text-bg-secondary {
-  background-color: #4a351d !important;
-  color: var(--accent-glow) !important;
+  background-color: var(--accent-amber) !important;
+  color: #ffffff !important;
 }
 
 #cartonToggleBtn.btn-dark {
-  background-color: var(--accent-gold);
-  border-color: var(--accent-gold);
-  color: #1c1208;
+  background-color: var(--accent-amber);
+  border-color: var(--accent-amber);
+  color: #ffffff;
   font-weight: 600;
 }
 
 #cartonToggleBtn.btn-dark:hover {
-  background-color: var(--accent-glow);
-  border-color: var(--accent-glow);
-  color: #1c1208;
+  background-color: var(--accent-amber-hover);
+  border-color: var(--accent-amber-hover);
+  color: #ffffff;
 }
 
 /* 3D Carton Box Section */
@@ -273,12 +275,8 @@ section.bg-light {
   overflow: hidden;
   touch-action: none;
   cursor: grab;
-  border: 1px solid var(--border-kraft);
-  background:
-    radial-gradient(circle at 7% 30%, #ffe2a8 0 8px, #b9782f55 22px, transparent 60px),
-    radial-gradient(circle at 93% 30%, #ffe2a8 0 8px, #b9782f55 22px, transparent 60px),
-    radial-gradient(ellipse at 100% 0, #8a5a2566, transparent 50%),
-    radial-gradient(ellipse at 50% 60%, #3a2712, #120c06 70%);
+  border: 1px solid var(--border-navy);
+  background: radial-gradient(circle at 50% 45%, #122136 0%, var(--bg-navy) 78%);
 }
 
 #cartonView:active {
@@ -297,11 +295,11 @@ section.bg-light {
   white-space: nowrap;
   font-weight: 600;
   font-size: 0.9rem;
-  color: var(--text-kraft);
-  border-bottom: 1px solid var(--text-kraft);
+  color: var(--text-light);
+  border-bottom: 1px solid var(--accent-amber-hover);
   padding: 0 4px;
   opacity: 0;
-  text-shadow: 0 0 8px var(--accent-glow);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
 }
 
 #cartonTag::after {
@@ -317,19 +315,42 @@ section.bg-light {
 }
 
 .carton-spec-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-kraft);
-  border-left: 4px solid var(--accent-gold);
-  color: var(--text-kraft);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-amber);
+  color: var(--text-dark);
 }
 
 /* Location links & Footer */
 a.text-dark {
-  color: var(--accent-glow) !important;
+  color: var(--bg-navy) !important;
 }
 
-footer.bg-white {
-  background-color: var(--bg-elevated) !important;
-  border-top-color: var(--border-kraft) !important;
-  color: var(--text-muted-kraft) !important;
+footer {
+  background-color: var(--bg-navy) !important;
+  border-top-color: var(--border-navy) !important;
+  color: var(--text-muted-navy) !important;
 }
+
+.wa-float-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 84px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #16a34a;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .wa-float-btn:hover {
+      background: #15803d;
+      color: #ffffff;
+    }

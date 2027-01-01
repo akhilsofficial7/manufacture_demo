@@ -3,14 +3,59 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Contact — MANUFACTURE</title>
+  <title>Contact — AJA Containers Private Limited</title>
+  <link rel="icon" type="image/webp" href="logo.webp" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="style.css" rel="stylesheet" />
+  <style>
+    .brand-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo-img {
+      height: 36px;
+      width: 36px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 2px;
+    }
+    .wa-float-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 84px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #16a34a;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .wa-float-btn:hover {
+      background: #15803d;
+      color: #ffffff;
+    }
+  </style>
 </head>
-<body class="d-flex flex-column min-vh-100" style="background: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)), url('manufacturer.png') center / cover fixed no-repeat;">
-  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+<body class="d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg border-bottom sticky-top">
     <div class="container position-relative">
-      <a class="navbar-brand fw-bold text-uppercase" href="index.html">Manufacture</a>
+      <a class="navbar-brand fw-bold text-uppercase brand-logo-wrap" href="index.html">
+        <img
+          src="logo.webp"
+          alt="AJA Containers Logo"
+          class="brand-logo-img"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'AJA',className:'badge text-bg-warning text-dark'}))">
+        <span>AJA Containers Private Limited</span>
+      </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -20,7 +65,7 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
 
           <li class="nav-item dropdown tesla-dropdown">
-            <a class="nav-link dropdown-toggle" href="products.html" id="productsMenu" aria-expanded="false">
+            <a class="nav-link dropdown-toggle" href="products.html" id="productsMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               Products
             </a>
             <div class="dropdown-menu tesla-mega-menu" aria-labelledby="productsMenu">
@@ -30,22 +75,22 @@
                     <div class="row g-4 text-center">
                       <div class="col-md-4">
                         <a href="products.html#heavy" class="text-decoration-none text-dark d-block">
-                          <img src="manufacturer.png" class="mega-thumb mb-2" alt="Cargo Cartons" onerror="this.src='https://placehold.co/600x320/f4f4f4/171a20?text=Cargo+Cartons'">
-                          <div class="fw-semibold small">Cargo Cartons</div>
+                          <img src="battery.webp" class="mega-thumb mb-2" alt="Battery Cartons" onerror="this.src='https://placehold.co/600x320/0c1624/f8fafc?text=Battery+Cartons'">
+                          <div class="fw-semibold small">Battery Cartons (5/7-Ply)</div>
                           <div class="small text-muted"><span class="text-decoration-underline">View Specs</span></div>
                         </a>
                       </div>
                       <div class="col-md-4">
                         <a href="products.html#stretch-film" class="text-decoration-none text-dark d-block">
-                          <img src="plastic image.png" class="mega-thumb mb-2" alt="Plastic Stretch Film" onerror="this.src='https://placehold.co/600x320/f4f4f4/171a20?text=Plastic+Film'">
+                          <img src="film.png" class="mega-thumb mb-2" alt="Plastic Stretch Film" onerror="this.src='https://placehold.co/600x320/0c1624/f8fafc?text=Plastic+Film'">
                           <div class="fw-semibold small">Plastic Stretch Film</div>
                           <div class="small text-muted"><span class="text-decoration-underline">View Specs</span></div>
                         </a>
                       </div>
                       <div class="col-md-4">
                         <a href="products.html#ecommerce" class="text-decoration-none text-dark d-block">
-                          <img src="die.png" class="mega-thumb mb-2" alt="Die-Cut & Export" onerror="this.src='https://placehold.co/600x320/f4f4f4/171a20?text=Die-Cut+%26+Export'">
-                          <div class="fw-semibold small">Die-Cut &amp; Export</div>
+                          <img src="dieexp.webp" class="mega-thumb mb-2" alt="E-Commerce Die-Cut" onerror="this.src='https://placehold.co/600x320/0c1624/f8fafc?text=E-Commerce+Die-Cut'">
+                          <div class="fw-semibold small">E-Commerce Die-Cut</div>
                           <div class="small text-muted"><span class="text-decoration-underline">View Specs</span></div>
                         </a>
                       </div>
@@ -66,62 +111,65 @@
             </div>
           </li>
 
+          <li class="nav-item"><a class="nav-link" href="machinery.html">Machinery</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link active fw-semibold" href="contact.html">Contact</a></li>
         </ul>
-
-        <div class="d-flex gap-2">
-          <a href="https://wa.me/917559073272" target="_blank" aria-label="WhatsApp" title="WhatsApp" class="text-decoration-none d-inline-flex align-items-center">
-            <img src="whatsapp.png" alt="WhatsApp" class="wa-icon" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'💬',style:'font-size:22px;line-height:1;'}))">
-          </a>
-        </div>
       </div>
     </div>
   </nav>
 
-  <header class="py-5 border-bottom" style="background: linear-gradient(90deg, rgba(17, 20, 24, 0.86) 0%, rgba(17, 20, 24, 0.62) 100%), url('manufacturer.png') center / cover no-repeat; min-height: 290px; display: flex; align-items: center;">
+  <header class="py-5 border-bottom" style="background: linear-gradient(90deg, rgba(6, 13, 22, 0.90) 0%, rgba(12, 22, 36, 0.72) 100%), url('manufacturer.png') center / cover no-repeat; min-height: 290px; display: flex; align-items: center;">
     <div class="container">
-      <p class="text-uppercase small text-white-50 mb-2" style="letter-spacing: 0.16em;">Direct Desk</p>
-      <h1 class="display-5 fw-semibold mb-2 text-white">Contact Us</h1>
-      <p class="text-white-50 mb-0 col-lg-8">
-        Reach out directly via WhatsApp or email for bulk corrugated cargo cartons and industrial stretch film specifications.
+      <p class="text-uppercase small mb-2" style="letter-spacing: 0.16em; color: var(--accent-amber-hover);">Direct Desk</p>
+      <h1 class="display-5 fw-semibold mb-2 text-white">Contact AJA Containers Private Limited</h1>
+      <p class="mb-0 col-lg-8" style="color: var(--text-muted-navy);">
+        Send an inquiry directly to our email or reach out via WhatsApp for bulk corrugated cartons and industrial stretch film specifications.
       </p>
     </div>
   </header>
 
   <main class="py-5">
     <div class="container">
-      <div class="row g-4 align-items-stretch">
+      <div class="row g-4 align-items-stretch mb-4">
         <div class="col-lg-5">
-          <div class="p-4 border rounded h-100 d-flex flex-column justify-content-between bg-white shadow-sm">
+          <div class="p-4 border rounded h-100 d-flex flex-column justify-content-between">
             <div>
               <h2 class="h5 fw-bold mb-3">Facility &amp; Contact Details</h2>
+              <p class="small mb-3">
+                <strong>Company:</strong><br />
+                AJA Containers Private Limited
+              </p>
               <p class="small mb-3">
                 <strong>Address:</strong><br />
                 Plot No. 70 S5, Plastic Park, Tamot,<br />
                 Raisen, Madhya Pradesh, India
               </p>
               <p class="small mb-3">
-                <strong>Email:</strong><br />
-                <a href="mailto:sales@manufacture-demo.com" class="text-dark">sales@manufacture-demo.com</a>
+                <strong>Email / Gmail:</strong><br />
+                <a href="mailto:ajapackingcontainers@gmail.com" class="text-dark fw-semibold">ajapackingcontainers@gmail.com</a>
               </p>
               <p class="small mb-0">
-                <strong>WhatsApp:</strong><br />
-                <a href="https://wa.me/917559073272" target="_blank" class="text-success fw-semibold text-decoration-none">
+                <strong>WhatsApp / Phone Numbers:</strong><br />
+                <a href="https://wa.me/917559073272" target="_blank" rel="noopener" class="text-success fw-semibold text-decoration-none d-inline-block mt-1">
                   +91 75590 73272
+                </a><br />
+                <a href="https://wa.me/917012779790" target="_blank" rel="noopener" class="text-success fw-semibold text-decoration-none d-inline-block mt-1">
+                  +91 70127 79790
                 </a>
               </p>
             </div>
 
             <div class="d-flex flex-wrap gap-2 mt-4">
-              <a href="https://wa.me/917559073272" target="_blank" class="btn btn-success">WhatsApp</a>
-              <a href="mailto:sales@manufacture-demo.com" class="btn btn-outline-dark">Email Us</a>
+              <a href="https://wa.me/917559073272" target="_blank" rel="noopener" class="btn btn-success">WhatsApp 1</a>
+              <a href="https://wa.me/917012779790" target="_blank" rel="noopener" class="btn btn-success">WhatsApp 2</a>
+              <a href="#inquiryForm" class="btn btn-outline-dark">Send Inquiry</a>
             </div>
           </div>
         </div>
 
         <div class="col-lg-7">
-          <div class="ratio ratio-16x9 border rounded overflow-hidden h-100 shadow-sm bg-white">
+          <div class="ratio ratio-16x9 border rounded overflow-hidden h-100">
             <iframe
               src="https://www.google.com/maps?q=Plastic+Park,+Tamot,+Raisen,+Madhya+Pradesh,+India&output=embed"
               style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
@@ -129,31 +177,214 @@
           </div>
         </div>
       </div>
+
+      <!-- Direct Email Inquiry Form -->
+      <div class="row">
+        <div class="col-12">
+          <div class="p-4 p-md-5 border rounded" id="inquirySection">
+            <h2 class="h4 fw-bold mb-1">Send a Direct Inquiry</h2>
+            <p class="text-muted small mb-4">
+              Enter your details and requirements below. Messages are delivered directly to <strong>ajapackingcontainers@gmail.com</strong>.
+            </p>
+
+            <form id="inquiryForm" class="row g-3" novalidate>
+              <div class="col-md-6">
+                <label for="senderName" class="form-label small fw-semibold">Your Name *</label>
+                <input type="text" class="form-control" id="senderName" name="name" placeholder="Enter your full name" minlength="2" required />
+              </div>
+
+              <div class="col-md-6">
+                <label for="senderEmail" class="form-label small fw-semibold">Your Gmail Address *</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="yourname@gmail.com"
+                  required
+                />
+                <div class="form-text">Valid <code>@gmail.com</code> address required (typos/temp domains blocked).</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="senderPhone" class="form-label small fw-semibold">Phone / WhatsApp Number *</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="senderPhone"
+                  name="phone"
+                  placeholder="+91 98765 43210"
+                  required
+                />
+                <div class="form-text">Required for quote &amp; sample coordination.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="inquirySubject" class="form-label small fw-semibold">Requirement / Subject</label>
+                <input type="text" class="form-control" id="inquirySubject" name="_subject" placeholder="e.g. 5-Ply Battery Cartons Quote" />
+              </div>
+
+              <div class="col-12">
+                <label for="inquiryMessage" class="form-label small fw-semibold">Inquiry Details / Content *</label>
+                <textarea class="form-control" id="inquiryMessage" name="message" rows="5" minlength="10" placeholder="Dimensions, ply/GSM specs, quantity, delivery city..." required></textarea>
+              </div>
+
+              <!-- Honeypot spam protection -->
+              <input type="text" name="_honey" id="honeyField" style="display:none" tabindex="-1" autocomplete="off" />
+
+              <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                <button type="submit" id="inquirySubmitBtn" class="btn btn-primary px-4">Send Message</button>
+                <div id="inquiryStatus" class="small" role="status" aria-live="polite"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
     </div>
   </main>
 
-  <footer class="py-3 bg-white border-top text-center small text-muted mt-auto">
-    &copy; 2026 Manufacture. All rights reserved.
+  <!-- Floating / Popup WhatsApp Button -->
+  <a
+    href="https://wa.me/917012779790?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20AJA%20Containers."
+    target="_blank"
+    rel="noopener"
+    class="wa-float-btn"
+    aria-label="WhatsApp +91 70127 79790"
+    title="WhatsApp: +91 70127 79790"
+  >
+    <img src="whatsapp.png" alt="WhatsApp" class="wa-icon-sm" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'💬',style:'font-size:18px;line-height:1;'}))">
+    <span>WhatsApp</span>
+  </a>
+
+  <footer class="py-4 border-top text-center small mt-auto">
+    &copy; 2027 AJA Containers Private Limited. All rights reserved.
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     document.querySelectorAll('.tesla-dropdown').forEach((dd) => {
-      const menu = dd.querySelector('.dropdown-menu');
-      const toggle = dd.querySelector('[data-bs-toggle="dropdown"], #productsMenu');
+      const toggle = dd.querySelector('[data-bs-toggle="dropdown"]');
+      const instance = bootstrap.Dropdown.getOrCreateInstance(toggle);
       dd.addEventListener('mouseenter', () => {
-        if (window.innerWidth >= 992) {
-          menu?.classList.add('show');
-          toggle?.setAttribute('aria-expanded', 'true');
-        }
+        if (window.innerWidth >= 992) instance.show();
       });
       dd.addEventListener('mouseleave', () => {
-        if (window.innerWidth >= 992) {
-          menu?.classList.remove('show');
-          toggle?.setAttribute('aria-expanded', 'false');
-        }
+        if (window.innerWidth >= 992) instance.hide();
       });
     });
+
+    const inquiryForm = document.getElementById('inquiryForm');
+    const inquiryBtn = document.getElementById('inquirySubmitBtn');
+    const inquiryStatus = document.getElementById('inquiryStatus');
+    const COOLDOWN_MS = 60 * 1000;
+    const COOLDOWN_KEY = 'aja_last_inquiry_ts';
+
+    function setStatus(msg, type = 'muted') {
+      const map = {
+        muted: 'small text-muted',
+        success: 'small text-success fw-semibold',
+        error: 'small text-danger fw-semibold'
+      };
+      inquiryStatus.className = map[type] || map.muted;
+      inquiryStatus.textContent = msg;
+    }
+
+    function isValidGmail(email) {
+      const clean = email.trim().toLowerCase();
+      const blocked = ['gmial.com', 'gamil.com', 'gnail.com', 'tempmail.com', 'mailinator.com', '10minutemail.com'];
+      const parts = clean.split('@');
+      if (parts.length !== 2) return false;
+      const [local, domain] = parts;
+      if (blocked.includes(domain)) return false;
+      if (domain !== 'gmail.com' && domain !== 'googlemail.com') return false;
+      return /^[a-z0-9.+]{3,64}$/.test(local) && !local.startsWith('.') && !local.endsWith('.') && !local.includes('..');
+    }
+
+    function isValidPhone(phone) {
+      const digits = phone.replace(/\D/g, '');
+      if (digits.length === 10) return /^[6-9]\d{9}$/.test(digits);
+      if (digits.length === 12 && digits.startsWith('91')) return /^91[6-9]\d{9}$/.test(digits);
+      return digits.length >= 10 && digits.length <= 15 && !/^(\d)\1+$/.test(digits);
+    }
+
+    inquiryForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      if (document.getElementById('honeyField').value.trim() !== '') {
+        setStatus('Submission blocked.', 'error');
+        return;
+      }
+
+      const lastTs = Number(localStorage.getItem(COOLDOWN_KEY) || 0);
+      const remaining = COOLDOWN_MS - (Date.now() - lastTs);
+      if (remaining > 0) {
+        setStatus(`Please wait ${Math.ceil(remaining / 1000)}s before sending another inquiry.`, 'error');
+        return;
+      }
+
+      const name = document.getElementById('senderName').value.trim();
+      const email = document.getElementById('senderEmail').value.trim();
+      const phone = document.getElementById('senderPhone').value.trim();
+      const subject = document.getElementById('inquirySubject').value.trim() || 'New Inquiry — AJA Containers';
+      const message = document.getElementById('inquiryMessage').value.trim();
+
+      if (name.length < 2) {
+        setStatus('Please enter your full name.', 'error');
+        return;
+      }
+      if (!isValidGmail(email)) {
+        setStatus('Please enter a valid @gmail.com address (typos/temporary domains are blocked).', 'error');
+        return;
+      }
+      if (!isValidPhone(phone)) {
+        setStatus('Please enter a valid 10-digit or country-code phone/WhatsApp number.', 'error');
+        return;
+      }
+      if (message.length < 10) {
+        setStatus('Please enter at least 10 characters in your inquiry details.', 'error');
+        return;
+      }
+
+      const payload = {
+        name,
+        email,
+        phone,
+        _subject: subject,
+        message,
+        _template: 'table',
+        _captcha: 'true'
+      };
+
+      inquiryBtn.disabled = true;
+      inquiryBtn.textContent = 'Sending...';
+      setStatus('');
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/ajapackingcontainers@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json();
+        if (res.ok && (data.success === 'true' || data.success === true)) {
+          localStorage.setItem(COOLDOWN_KEY, String(Date.now()));
+          setStatus('Inquiry sent! Check ajapackingcontainers@gmail.com (confirm activation email on first test).', 'success');
+          inquiryForm.reset();
+        } else {
+          throw new Error(data.message || 'Submission failed');
+        }
+      } catch (err) {
+        setStatus(`Could not send (${err.message || 'network/CORS error'}). Deploy on Vercel or email ajapackingcontainers@gmail.com.`, 'error');
+      } finally {
+        inquiryBtn.disabled = false;
+        inquiryBtn.textContent = 'Send Message';
+      }
+    });
   </script>
+  <script src="chatbot.js"></script>
 </body>
 </html>
