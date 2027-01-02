@@ -1,0 +1,7 @@
+.machine-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  background: #0c1624;
+  border-bottom: 1px solid var(--border-subtle);
+}

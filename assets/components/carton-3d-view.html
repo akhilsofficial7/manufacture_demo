@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Carton Box 3D View</title>
+<meta name="claude:search" content="A 3D corrugated carton box viewer. Drag to rotate, tap to open the lid, unfold the sides and separate the 5-ply layers. Dark warm studio look with glowing dust.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="../css/carton-3d-view.css" rel="stylesheet">
+</head>
+<body>
+<main>
+<h1>Our carton box</h1>
+<p>Drag to rotate. Tap the box to open it.</p>
+<div id="view"><div id="tag">3-Ply • 5-Ply • Real Fluting</div></div>
+<button id="btn">Open box</button>
+<dl id="specs" hidden>
+<div><dt>Liners</dt><dd>Kraft paper, 150–180 GSM (sample)</dd></div>
+<div><dt>Fluting</dt><dd>B flute, about 3 mm (sample)</dd></div>
+<div><dt>Ply options</dt><dd>3-ply and 5-ply</dd></div>
+<div><dt>Size</dt><dd>30 × 15 × 30 cm (sample)</dd></div>
+<div><dt>Load capacity</dt><dd>Up to 10 kg (sample)</dd></div>
+</dl>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" integrity="sha384-wagZhIFgY4hD+7awjQjR4e2E294y6J2HSnd8eTNc15ZubTeQeVRZwhQJ+W6hnBsf" crossorigin="anonymous"></script>
+<script src="../js/carton-3d-view.js"></script>
+</body>
+</html>
